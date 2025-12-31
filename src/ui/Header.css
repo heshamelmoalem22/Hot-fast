@@ -1,0 +1,42 @@
+.ml-60 {
+    margin-left: 10rem;
+}
+.Link{
+    font-size: larger;
+    font-weight: 900;
+    font-family: cursive;
+   
+}
+@media(max-width: 440px) {
+   
+    .Link {
+        font-size: 12px;
+        font-weight: 900;
+        font-family: cursive;
+        margin-left: 0;
+        /* margin-right: 1rem; */
+    }
+}
+.header_style {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  background-color: #f97316; /* bg-orange-600 */
+  color: white; /* text-white */
+  padding: 1rem; /* p-4 */
+  display: flex; /* flex */
+  align-items: center; /* items-center */
+  justify-content: space-between; /* justify-between */
+  flex-wrap: wrap; /* يسمح بتكسير العناصر عند الحاجة */
+}
+
+/* Media Query للشاشات الصغيرة (مثلاً أقل من 640px) */
+@media (max-width: 440px) {
+  .header_style {
+    flex-direction: row; /* يجعل العناصر في عمود */
+    align-items: flex-start; /* يضعهم بمحاذاة اليسار */
+    padding: 0.10rem;
+  }
+}

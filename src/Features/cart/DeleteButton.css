@@ -1,0 +1,10 @@
+.DeleteButton{
+    background-color: black;
+    color:red;
+    height: 33px;
+    width: 33px;
+    border-radius: 17px;
+    margin-right: 6px;
+    font-weight: bold;
+
+}

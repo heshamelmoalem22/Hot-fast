@@ -1,0 +1,35 @@
+/* .body {
+} */
+body{
+    
+    background-color: #c1bcbc;
+   
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    overflow-x: hidden;
+    padding-top: 4rem;
+    margin: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+}
+/* Define the fade-up animation */
+@keyframes fade-up {
+    0% {
+        opacity: 0; /* Start fully transparent */
+        transform: translateY(20px); /* Start slightly down */
+    }
+    100% {
+        opacity: 1; /* End fully visible */
+        transform: translateY(0); /* End in original position */
+    }
+}
+
+/* Apply the animation to the element */
+.fade-up {
+    animation: fade-up 0.5s ease forwards; /* Adjust duration and easing as needed */
+}
+.hidden {
+    opacity: 0;
+}

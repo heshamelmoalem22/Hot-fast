@@ -1,0 +1,16 @@
+.imgInCart{
+      
+    height: 86px !important;
+    width: 90px;
+    /* -o-object-fit: cover; */
+    /* object-fit: cover; */
+    border-radius: 39px;
+    padding: 5px;
+    margin-top: -1px;
+    margin-left: 0px;
+}
+
+.cart-list{
+    height: 100px;
+    width: 500px;
+}

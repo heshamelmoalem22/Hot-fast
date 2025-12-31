@@ -1,0 +1,21 @@
+.max-w-xs {
+    max-width: 27rem;
+}
+.mr-5{
+    background-color: rgb(253, 251, 251);
+}
+@media (max-width: 440px) {
+    .max-w-xs {
+        max-width: 30%;
+    }
+}
+@media (min-width: 1024px) {
+    .max-w-xs {
+        max-width: 30%;
+    }
+    .mr-5 {
+        margin-left: 29px !important;
+    }
+ 
+
+}

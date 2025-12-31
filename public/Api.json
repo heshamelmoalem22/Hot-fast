@@ -1,0 +1,230 @@
+{
+    "products": [
+      {
+        "id": 1,
+        "name": "Margherita",
+        "description": "Classic pizza with fresh mozzarella, tomatoes, and basil.",
+        "price": 12.99,
+        "image_url": "/pexels-caleboquendo-3023476.jpg",
+        "ingredients": ["mozzarella", "tomatoes", "basil"],
+        "sold_out": true
+      },
+      {
+        "id": 2,
+        "name": "Pepperoni",
+        "description": "Pepperoni slices on top of a cheesy base.",
+        "price": 14.99,
+        "image_url": "/pexels-mounir-salah-2974452-14709723.jpg",
+        "ingredients": ["mozzarella", "pepperoni"],
+        "sold_out": false
+      },
+      {
+        "id": 3,
+        "name": "Vegetarian",
+        "description": "A mix of fresh vegetables and mozzarella.",
+        "price": 13.99,
+        "image_url": "http://forkify-api.herokuapp.com/images/Pizza2BDip2B12B500c4c0a26c.jpg",
+        "ingredients": ["mozzarella", "bell peppers", "onions", "mushrooms", "olives"],
+        "sold_out": false
+      },
+      {
+        "id": 4,
+        "name": "BBQ Chicken",
+        "description": "Grilled chicken, BBQ sauce, and red onions.",
+        "price": 15.99,
+        "image_url": "http://forkify-api.herokuapp.com/images/BBQChickenPizzawithCauliflowerCrust5004699695624ce.jpg",
+        "ingredients": ["chicken", "BBQ sauce", "mozzarella", "red onions"],
+        "sold_out": false
+      },
+      {
+        "id": 5,
+        "name": "Hawaiian",
+        "description": "Ham, pineapple, and cheese.",
+        "price": 14.49,
+        "image_url": "http://forkify-api.herokuapp.com/images/Pizza2BQuesadillas2B2528aka2BPizzadillas25292B5002B834037bf306b.jpg",
+        "ingredients": ["ham", "pineapple", "mozzarella"],
+        "sold_out": false
+      },
+      {
+        "id": 6,
+        "name": "Buffalo Chicken",
+        "description": "Spicy buffalo chicken with blue cheese.",
+        "price": 16.49,
+        "image_url": "http://forkify-api.herokuapp.com/images/sweetpotatokalepizza2c6db.jpg",
+        "ingredients": ["chicken", "buffalo sauce", "blue cheese", "mozzarella"],
+        "sold_out": false
+      },
+      {
+        "id": 7,
+        "name": "Four Cheese",
+        "description": "A blend of mozzarella, cheddar, parmesan, and gorgonzola.",
+        "price": 13.49,
+        "image_url": "http://forkify-api.herokuapp.com/images/PizzaDip21of14f05.jpg",
+        "ingredients": ["mozzarella", "cheddar", "parmesan", "gorgonzola"],
+        "sold_out": false
+      },
+      {
+        "id": 8,
+        "name": "Pesto Veggie",
+        "description": "Pesto sauce with mixed vegetables and mozzarella.",
+        "price": 13.99,
+        "image_url": "/pexels-enginakyurt-1435903.jpg",
+        "ingredients": ["pesto", "mozzarella", "zucchini", "bell peppers", "spinach"],
+        "sold_out": false
+      },
+      {
+        "id": 9,
+        "name": "Meat Lovers",
+        "description": "Pepperoni, sausage, ham, and bacon.",
+        "price": 17.99,
+        "image_url": "/pexels-saizstudio-19798788.jpg",
+        "ingredients": ["pepperoni", "sausage", "ham", "bacon", "mozzarella"],
+        "sold_out": false
+      },
+      {
+        "id": 10,
+        "name": "Spinach & Feta",
+        "description": "Spinach, feta cheese, and mozzarella.",
+        "price": 12.99,
+        "image_url": "/pexels-thiago-diniz-420898760-15344190.jpg",
+        "ingredients": ["spinach", "feta", "mozzarella"],
+        "sold_out": false
+      },
+      {
+        "id": 11,
+        "name": "Chicken Alfredo",
+        "description": "Creamy Alfredo sauce with grilled chicken.",
+        "price": 15.49,
+        "image_url": "/pexels-daniel-reche-718241-3616956.jpg",
+        "ingredients": ["chicken", "Alfredo sauce", "mozzarella", "parmesan"],
+        "sold_out": false
+      },
+      {
+        "id": 12,
+        "name": "Caprese",
+        "description": "Fresh mozzarella, tomatoes, and basil drizzled with balsamic.",
+        "price": 13.49,
+        "image_url": "http://forkify-api.herokuapp.com/images/pizza292x2007a259a79.jpg",
+        "ingredients": ["mozzarella", "tomatoes", "basil", "balsamic glaze"],
+        "sold_out": false
+      },
+      {
+        "id": 13,
+        "name": "Shrimp Scampi",
+        "description": "Garlic shrimp with mozzarella and herbs.",
+        "price": 18.99,
+        "image_url": "/pexels-qamar657-22806864.jpg",
+        "ingredients": ["shrimp", "garlic", "mozzarella", "parsley"],
+        "sold_out": true
+      },
+      {
+        "id": 14,
+        "name": "Greek",
+        "description": "Olives, feta cheese, and tomatoes.",
+        "price": 14.49,
+        "image_url": "http://forkify-api.herokuapp.com/images/Taco2BQuesadilla2BPizza2B5002B4417a4755e35.jpg",
+        "ingredients": ["feta", "olives", "tomatoes", "red onions"],
+        "sold_out": false
+      },
+      {
+        "id": 15,
+        "name": "Cheeseburger",
+        "description": "Beef, cheese, pickles, and onions.",
+        "price": 15.99,
+        "image_url": "/pexels-valeriya-27819655.jpg",
+        "ingredients": ["beef", "cheddar", "pickles", "onions"],
+        "sold_out": false
+      },
+      {
+        "id": 16,
+        "name": "Taco",
+        "description": "Ground beef, cheese, lettuce, and salsa.",
+        "price": 14.99,
+        "image_url": "http://forkify-api.herokuapp.com/images/Avocado2Band2BFried2BEgg2BBreakfast2BPizza2B5002B296294dcea8a.jpg",
+        "ingredients": ["ground beef", "cheddar", "lettuce", "salsa"],
+        "sold_out": false
+      },
+      {
+        "id": 17,
+        "name": "Cheesy Garlic",
+        "description": "Garlic butter and mozzarella cheese.",
+        "price": 11.99,
+        "image_url": "http://forkify-api.herokuapp.com/images/Thai2BChicken2BPizza2Bwith2BSweet2BChili2BSauce2B5002B435581bcf578.jpg",
+        "ingredients": ["garlic", "butter", "mozzarella"],
+        "sold_out": false
+      },
+      {
+        "id": 18,
+        "name": "Sicilian",
+        "description": "Thick crust with pepperoni and mozzarella.",
+        "price": 16.99,
+        "image_url": "http://forkify-api.herokuapp.com/images/steakhousepizza0b87.jpg",
+        "ingredients": ["pepperoni", "mozzarella", "thick crust"],
+        "sold_out": false
+      },
+      {
+        "id": 19,
+        "name": "Buffalo Veggie",
+        "description": "Spicy buffalo sauce with vegetables.",
+        "price": 13.99,
+        "image_url": "http://forkify-api.herokuapp.com/images/peachbasilpizza6c7de.jpg",
+        "ingredients": ["buffalo sauce", "bell peppers", "onions", "mozzarella"],
+        "sold_out": false
+      },
+      {
+        "id": 20,
+        "name": "Eggplant Parmesan",
+        "description": "Breaded eggplant with marinara and mozzarella.",
+        "price": 14.99,
+        "image_url": "/pexels-shameel-mukkath-3421394-15029903.jpg",
+        "ingredients": ["eggplant", "marinara", "mozzarella"],
+        "sold_out": false
+      },
+      {
+        "id": 21,
+        "name": "Teriyaki Chicken",
+        "description": "Grilled chicken with teriyaki sauce.",
+        "price": 15.49,
+        "image_url": "/pexels-shameel-mukkath-3421394-5640011.jpg",
+        "ingredients": ["chicken", "teriyaki sauce", "mozzarella"],
+        "sold_out": false
+      },
+      {
+        "id": 22,
+        "name": "Philly Cheesesteak",
+        "description": "Beef, onions, and cheese.",
+        "price": 16.99,
+        "image_url": "/pexels-erick-galvan-323522487-13730505.jpg",
+        "ingredients": ["beef", "cheddar", "onions"],
+        "sold_out": false
+      },
+      {
+        "id": 23,
+        "name": "Corned Beef",
+        "description": "Corned beef with sauerkraut and Swiss cheese.",
+        "price": 15.99,
+        "image_url": "/pexels-pnw-prod-9353420.jpg",
+        "ingredients": ["eggplant", "marinara", "mozzarella"],
+        "sold_out": false
+  },
+  
+    {
+      "id": 24,
+      "name": "Classic Burger",
+      "description": "Juicy beef patty with lettuce, tomato, and mayo.",
+      "price": 9.99,
+      "image_url": "/pexels-valeriya-1639557.jpg",
+      "sold_out": false,
+      "ingredients": ["beef patty", "lettuce", "tomato", "mayo", "burger bun"]
+    },
+    {
+      "id": 25,
+      "name": "Classic Burger",
+      "description": "Juicy beef patty with lettuce, tomato, and mayo.",
+      "price": 9.99,
+      "image_url": "/pexels-daniel-reche-718241-3616956.jpg",
+      "sold_out": false,
+      "ingredients": ["beef patty", "lettuce", "tomato", "mayo", "burger bun"]
+    }
+  
+  ]}
